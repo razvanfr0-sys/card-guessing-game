@@ -1,0 +1,10 @@
+{
+  "configurations": [
+  {
+    "name": "C#:/Prog${relativeFileDirname} Debug",
+    "type": "dotnet",
+    "request": "launch",
+    "projectPath": "${workspaceFolder}/<relative-path-to-project-folder/Prog${relativeFileDirname}.csproj"
+  }
+  ]
+}
